@@ -75,17 +75,29 @@ This lab outlines the prerequisites and installation of the open-source help des
 10. Launch IIS as an administrator
   - Search for IIS in the windows search bar and right click it and select open as administrator
 
-11. Register PHP from within lIS
+    <img width="425" height="461" alt="image" src="https://github.com/user-attachments/assets/9f97252b-72b8-4957-b736-4cff2d1e83d6" />
+
+
+11. Register PHP from within IIS
   - open the PHP manager
   - Register new PHP version
 
+    <img width="537" height="272" alt="image" src="https://github.com/user-attachments/assets/279d4af8-fce6-471d-a14c-1127ddd5da1f" />
+
+
 12. Reload IIS (Open IIS, Stop and Start the server)
-  - -The restart button can be found on the right side of the window
+  - The restart button can be found on the right side of the window
+    
+    <img width="206" height="272" alt="image" src="https://github.com/user-attachments/assets/73c22cda-29d6-4384-9619-ebfb59bb6fa2" />
+
 
 13. Download and install osTicket
   - from the osTicket-Installation-Files unzip or extract the (osTicketv1.15.8)
   - after extracting the folder click on the folder and then copy the "upload" folder into "c: linetpub\wwwroot"
   - Within "c: linetpub|wwwroot", Rename "upload" to "osTicket"
+
+    <img width="505" height="137" alt="image" src="https://github.com/user-attachments/assets/e5b0509a-727a-4cf2-bef4-c60eef5ab6c6" />
+
 
 14. Reload IIS as admin (Open IIS, Stop and Start the server)
   - The restart button can be found on the right side of the window
@@ -94,11 +106,20 @@ This lab outlines the prerequisites and installation of the open-source help des
   - On the left hand side of IIS, Expand on the VM name -> Sites - > Default Website -> osTicket
   - click on browse *:80(http)
 
+    <img width="866" height="154" alt="image" src="https://github.com/user-attachments/assets/8be9ae24-65ae-42be-bc8e-96f42af095ae" />
+
+    <img width="1028" height="827" alt="image" src="https://github.com/user-attachments/assets/3459db0a-26e9-43eb-af8b-986a7c738f70" />
+
+
+
 16. Enable extensions
   - open IIS, sites -> Default -> osTicket
   - Double-click PHP Manager
   - Click “Enable or disable an extension”
   - Enable: php_imap.dll, php_intl.dll, php_opcache.dll
+
+     <img width="400" height="405" alt="image" src="https://github.com/user-attachments/assets/51a47299-fbbb-431c-92de-d87620045437" />
+
 
 17. Refresh osTicket
   - Refresh the osTicket site in your browser, some extensions will now appear active
@@ -114,20 +135,38 @@ This lab outlines the prerequisites and installation of the open-source help des
   - New Permissions -> Everyone -> All
   -  go to add-> select principal-> Everyone-> click full access-> apply-> ok
 
+     <img width="359" height="422" alt="image" src="https://github.com/user-attachments/assets/b822510d-1daf-4109-96ee-c16341d1ed7a" />
+
+
 20. Continue osTicket installation
   - Continue the osTicket installer on your browser by filling the first half of the page.
 
+    <img width="487" height="707" alt="image" src="https://github.com/user-attachments/assets/a3ef35be-d868-47e2-ac63-ebcc6887ff6c" />
+
+
 21. Download and install Heidi SQL from the osTicket-Installation-Files
+
+    <img width="591" height="459" alt="image" src="https://github.com/user-attachments/assets/ed3ff195-48a1-4586-8f32-82bf27123965" />
+    
+
   - Open Heidi SQL and create a new session
   - fill in username and password as root
 
+    <img width="473" height="322" alt="image" src="https://github.com/user-attachments/assets/ce082540-14d3-40c8-8222-3fbfa72b8323" />
+
+
 22. Create new database
   - On the left side of the window, right click on "Unnamed" and click create new database and name it "osTicket".
+
+    <img width="279" height="322" alt="image" src="https://github.com/user-attachments/assets/7af46144-ad4a-4ab4-9a52-cbde639a6119" />
+
 
 23. Finish signing in database settings
   - Then go back to your osTicket browser and fill up the missing credentials. It should look something like this.
 
 24. Finalize osticket installation
+
+    <img width="830" height="649" alt="image" src="https://github.com/user-attachments/assets/06498297-9f9a-4f68-a29a-1371010e2b0a" />
 
 
 
